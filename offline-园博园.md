@@ -1,0 +1,1 @@
+$OFFLINE --north 39.8851 --west 116.1524 --south 39.8382 --east 116.2191 --output offline.db --maxZoom 20 --minZoom 3 --style http://mapeditor.momenta.works:8000/api/styles/5979455ef6c8302ad80e1f17/5a69da24551f80f8ec536342/publishStyle
